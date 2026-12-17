@@ -1,91 +1,73 @@
-## Salut, moi c'est TCHONGWANG NATHAN 👋
+<div align="center">
 
-### 🤖 Machine Learning Engineer | ☁️ Cloud & DevOps Engineer & 🛠️ Django Backend Developer
+# Nathan Tchongwang
 
-Je conçois des architectures logicielles robustes et des systèmes d'IA de bout en bout, de l'entraînement des modèles en profondeur jusqu'à leur mise en production industrialisée sur le Cloud. J'associe performance algorithmique, infrastructure as code (IaC), automatisation DevOps et backends scalables pour donner vie à des applications intelligentes et fiables.
+**Data Scientist · Développeur Backend Django**
 
----
+Master 1 Recherche SDIA — Douala, Cameroun
 
-### 🚀 Outils & Technologies
+<a href="https://tchongwang-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-tchongwang--portfolio.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<img src="https://img.shields.io/badge/Statut-Disponible%20en%20freelance-0F766E?style=flat-square" alt="Disponible en freelance"/>
 
-<p align="left" dir="auto">
-  <a href="https://www.python.org" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40">
-  </a>
-  <a href="https://pytorch.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40">
-  </a>
-  <a href="https://www.tensorflow.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="40" height="40">
-  </a>
-  <a href="https://scikit-learn.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40">
-  </a>
-  <a href="https://aws.amazon.com/" rel="nofollow">
-    <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40">
-  </a>
-  <a href="https://www.terraform.io/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40">
-  </a>
-  <a href="https://www.djangoproject.com/" rel="nofollow">
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40">
-  </a>
-  <a href="https://www.django-rest-framework.org/" rel="nofollow">
-    <img src="https://img.shields.io/badge/DJANGO%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white" alt="django rest framework" height="40">
-  </a>
-  <a href="https://www.postgresql.org" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40">
-  </a>
-  <a href="https://redis.io" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40">
-  </a>
-  <a href="https://docs.celeryq.dev/" rel="nofollow">
-    <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="celery" height="40">
-  </a>
-  <a href="https://www.docker.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40">
-  </a>
-  <a href="https://prometheus.io/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="prometheus" width="40" height="40">
-  </a>
-  <a href="https://grafana.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="grafana" width="40" height="40">
-  </a>
-  <a href="https://nginx.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40">
-  </a>
-  <a href="https://www.linux.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40">
-  </a>
-  <a href="https://git-scm.com/" rel="nofollow">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40">
-  </a>
-</p>
+</div>
 
----
+<br/>
 
-### 🧩 Domaines d'expertise
+## À propos
 
-| 🧠 Machine Learning & MLOps | ☁️ Cloud & DevOps (AWS / IaC) | 🌐 Backend Django |
-|---|---|---|
-| Deep Learning & Vision par Ordinateur | Infrastructure as Code (Terraform, AWS) | Architectures robustes (Django & DRF) |
-| Entraînement, Fine-tuning & Évaluation | Conteneurisation & Orchestration (Docker, Nginx) | Gestion asynchrone (Celery, Redis) |
-| MLOps & Déploiement de modèles | Monitoring, Observabilité (Prometheus, Grafana) | Modélisation & Optimisation (PostgreSQL) |
+Je conçois des applications web robustes avec Django et des modèles de Machine Learning pensés pour être utilisés en production. Mon approche : relier la rigueur de la data science à la solidité de l'ingénierie logicielle, pour livrer des solutions fiables, maintenables et utiles.
 
----
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>Backend</b><br/><br/>
+      Conception d'API REST, modélisation de bases de données, authentification, tâches asynchrones et conteneurisation.
+    </td>
+    <td width="33%" valign="top">
+      <b>Machine Learning</b><br/><br/>
+      Exploration et préparation des données, entraînement et évaluation de modèles, intégration dans des applications.
+    </td>
+    <td width="33%" valign="top">
+      <b>En cours d'approfondissement</b><br/><br/>
+      Cloud AWS, Infrastructure as Code avec Terraform, pratiques MLOps et observabilité.
+    </td>
+  </tr>
+</table>
 
-### 🔥 Streak & Activité Continue
+## Compétences techniques
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=tchongwangbakayoko619-star&theme=radical&hide_border=true" alt="GitHub Streak Stats" />
-</p>
+<table>
+  <tr>
+    <td width="200"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,django,postgres,redis,docker,nginx&perline=10" alt="Python, Django, PostgreSQL, Redis, Docker, Nginx"/></td>
+  </tr>
+  <tr>
+    <td><b>Data & Machine Learning</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=10" alt="PyTorch, TensorFlow, scikit-learn"/></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,ts,js,html,css&perline=10" alt="Next.js, TypeScript, JavaScript, HTML, CSS"/></td>
+  </tr>
+  <tr>
+    <td><b>Outils & environnement</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,linux&perline=10" alt="Git, GitHub, Linux"/></td>
+  </tr>
+  <tr>
+    <td><b>En apprentissage</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,terraform,prometheus,grafana&perline=10" alt="AWS, Terraform, Prometheus, Grafana"/></td>
+  </tr>
+</table>
 
----
+## Activité
 
-### 📌 À propos de moi
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=tchongwangbakayoko619-star&theme=dark&hide_border=true&background=0D1117">
+    <img src="https://streak-stats.demolab.com?user=tchongwangbakayoko619-star&theme=default&hide_border=true" alt="Statistiques de contribution GitHub"/>
+  </picture>
+</div>
 
-- 🔭 **Projets actuels :** Déploiement cloud sur AWS, automatisation d'infrastructures avec Terraform, et industrialisation de pipelines MLOps.
-- 🧠 **Stack ML :** Python, PyTorch, TensorFlow, scikit-learn
-- ☁️ **Stack Cloud & DevOps :** AWS, Terraform, Docker, Prometheus, Grafana, Nginx, Git, Linux CLI
-- 🌐 **Stack Backend :** Django, Django REST Framework, Celery, PostgreSQL, Redis
-- 💬 **Discutons de :** Cloud architecture, MLOps, automatisation Terraform et bonnes pratiques DevOps.
+## Contact
+
+Ouvert aux missions freelance et aux collaborations autour du développement backend et de la data science. Pour me contacter, rendez-vous sur mon [portfolio](https://tchongwang-portfolio.vercel.app/).
