@@ -15,7 +15,7 @@ Master 1 Recherche SDIA — Douala, Cameroun
 
 ## À propos
 
-Je conçois des applications web robustes avec Django et des modèles de Machine Learning pensés pour être utilisés en production. Mon approche : relier la rigueur de la data science à la solidité de l'ingénierie logicielle, pour livrer des solutions fiables, maintenables et utiles.
+Je développe des applications web robustes avec Django et des modèles de Machine Learning pensés pour la production. Mon approche : relier la rigueur de la data science à la solidité de l'ingénierie logicielle, pour livrer des solutions fiables, maintenables et utiles.
 
 <table>
   <tr>
