@@ -9,23 +9,17 @@ Master 1 Recherche SDIA — Douala, Cameroun
 <a href="https://tchongwang-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-tchongwang--portfolio.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <img src="https://img.shields.io/badge/Statut-Disponible%20en%20freelance-0F766E?style=flat-square" alt="Disponible en freelance"/>
 
+<br/><br/>
+
+<img src="./developer-coding.svg" width="480" alt="Développeur en train de coder"/>
+
 </div>
 
 <br/>
 
 ## À propos
 
-<table>
-  <tr>
-    <td width="55%" valign="middle">
-      Je développe des applications web robustes avec Django et des modèles de Machine Learning pensés pour la production.<br/><br/>
-      Mon approche : relier la rigueur de la data science à la solidité de l'ingénierie logicielle, pour livrer des solutions fiables, maintenables et utiles.
-    </td>
-    <td width="45%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="360" alt="Développeur en train de coder"/>
-    </td>
-  </tr>
-</table>
+Je développe des applications web robustes avec Django et des modèles de Machine Learning pensés pour la production. Mon approche : relier la rigueur de la data science à la solidité de l'ingénierie logicielle, pour livrer des solutions fiables, maintenables et utiles.
 
 <table>
   <tr>
