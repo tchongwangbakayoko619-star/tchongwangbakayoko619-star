@@ -4,13 +4,10 @@
 
 <br/><br/>
 
-<a href="https://tchongwang-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-101828?style=for-the-badge&labelColor=101828&color=101828&logoColor=2DD4BF&logo=vercel" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/lea-nathanael-tchongwang-6a6755391"><img src="https://img.shields.io/badge/LinkedIn-101828?style=for-the-badge&labelColor=101828&color=101828&logoColor=2DD4BF&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://github.com/tchongwangbakayoko619-star?tab=repositories"><img src="https://img.shields.io/badge/D%C3%A9p%C3%B4ts-101828?style=for-the-badge&labelColor=101828&color=101828&logoColor=2DD4BF&logo=github" alt="Dépôts"/></a>
+<a href="https://tchongwang-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&color=111111&logoColor=white&logo=vercel" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/lea-nathanael-tchongwang-6a6755391"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&color=111111&logoColor=white&logo=linkedin" alt="LinkedIn"/></a>
 
 </div>
-
-<br/>
 
 ## À propos
 
@@ -19,32 +16,38 @@ Je développe des **applications web robustes avec Django** et des **modèles de
 - **Formation** : Master 1 Recherche SDIA, Douala, Cameroun
 - **En ce moment** : Campus Event, une plateforme Django de gestion d'événements universitaires
 - **J'approfondis** : Cloud AWS, Terraform, pratiques MLOps et observabilité
-- **Disponibilité** : Ouvert aux missions freelance en backend et en data science
-
-## Projets phares
-
-<p align="center">
-  <a href="https://github.com/tchongwangbakayoko619-star/pred-reussite-etudiante-enspd"><img src="./assets/project-pred-reussite.svg" width="49%" alt="Réussite étudiante à l'ENSPD"/></a>
-  <a href="https://github.com/tchongwangbakayoko619-star/traffic-sign-cnn-classifier"><img src="./assets/project-traffic-sign.svg" width="49%" alt="Classificateur de panneaux routiers"/></a>
-  <a href="https://github.com/tchongwangbakayoko619-star/Plateforme-de-gestion-d-v-nements-universitaires"><img src="./assets/project-campus-event.svg" width="49%" alt="Campus Event"/></a>
-  <a href="https://github.com/tchongwangbakayoko619-star/api_gestion_biblotheque"><img src="./assets/project-biblioapi.svg" width="49%" alt="BiblioAPI"/></a>
-  <a href="https://github.com/tchongwangbakayoko619-star/transformer-data-mining"><img src="./assets/project-transformer-mining.svg" width="49%" alt="Transformer Data Mining"/></a>
-  <a href="https://github.com/tchongwangbakayoko619-star/Autoencodeur-avec-pytorch-sur-le-dataset-MINST"><img src="./assets/project-autoencoder.svg" width="49%" alt="Autoencodeur de débruitage"/></a>
-</p>
+- **Disponibilité** : ouvert aux missions freelance en backend et en data science
 
 ## Compétences techniques
 
-<img src="./assets/skills.svg" width="100%" alt="Compétences : Python, Django, Django REST, PostgreSQL, Redis, Celery, Nginx, PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, Jupyter, Next.js, TypeScript, JavaScript, HTML, CSS, Docker, Git, GitHub Actions, Linux, pytest. En cours : AWS, Terraform, Prometheus, Grafana, MLOps."/>
+| Domaine | Technologies |
+|:--|:--|
+| **Backend** | <img src="https://skillicons.dev/icons?theme=light&perline=12&i=python,django,postgres,redis,nginx" height="40" alt="Python, Django, PostgreSQL, Redis, Nginx"/> |
+| **Data et Machine Learning** | <img src="https://skillicons.dev/icons?theme=light&perline=12&i=pytorch,tensorflow,sklearn" height="40" alt="PyTorch, TensorFlow, scikit-learn"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?theme=light&perline=12&i=nextjs,ts,js,html,css" height="40" alt="Next.js, TypeScript, JavaScript, HTML, CSS"/> |
+| **Outils** | <img src="https://skillicons.dev/icons?theme=light&perline=12&i=docker,git,github,githubactions,linux" height="40" alt="Docker, Git, GitHub, GitHub Actions, Linux"/> |
+| **En apprentissage** | <img src="https://skillicons.dev/icons?theme=light&perline=12&i=aws,terraform,prometheus,grafana" height="40" alt="AWS, Terraform, Prometheus, Grafana"/> |
+
+## Projets phares
+
+| Projet | Description | Stack |
+|:--|:--|:--|
+| [**Réussite étudiante à l'ENSPD**](https://github.com/tchongwangbakayoko619-star/pred-reussite-etudiante-enspd) | Anticipe les risques d'échec des étudiants et propose des recommandations personnalisées. | Python, Flask, scikit-learn |
+| [**Classificateur de panneaux routiers**](https://github.com/tchongwangbakayoko619-star/traffic-sign-cnn-classifier) | Réseau convolutif entraîné sur GTSRB, servi par une API REST. Précision de 95 %. | PyTorch, Flask |
+| [**Campus Event**](https://github.com/tchongwangbakayoko619-star/Plateforme-de-gestion-d-v-nements-universitaires) | Plateforme de gestion d'événements universitaires. | Django, PostgreSQL, Docker |
+| [**BiblioAPI**](https://github.com/tchongwangbakayoko619-star/api_gestion_biblotheque) | API de gestion de bibliothèque : authentification JWT, emprunts, documentation Swagger, tests. | Django REST, pytest |
+| [**Transformer Data Mining**](https://github.com/tchongwangbakayoko619-star/transformer-data-mining) | Analyse des transformateurs de tension : extraction, nettoyage, EDA et application Streamlit. | Pandas, Streamlit |
+| [**Autoencodeur de débruitage**](https://github.com/tchongwangbakayoko619-star/Autoencodeur-avec-pytorch-sur-le-dataset-MINST) | Autoencodeur convolutionnel qui reconstruit des images MNIST bruitées. | PyTorch |
 
 ## Activité
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=tchongwangbakayoko619-star&hide_border=true&border_radius=12&background=0A0F1A&stroke=1D2939&ring=2DD4BF&fire=2DD4BF&currStreakNum=F5F7FA&sideNums=F5F7FA&currStreakLabel=2DD4BF&sideLabels=D0D5DD&dates=667085&locale=fr" width="100%" alt="Statistiques de contribution GitHub"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=tchongwangbakayoko619-star&theme=dark&hide_border=true&background=0D1117&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&locale=fr">
+    <img src="https://streak-stats.demolab.com?user=tchongwangbakayoko619-star&hide_border=true&background=FAFAF8&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&locale=fr" alt="Statistiques de contribution GitHub"/>
+  </picture>
 </div>
 
 ## Contact
 
-Ouvert aux missions freelance et aux collaborations autour du développement backend et de la data science.
-
-<a href="https://tchongwang-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Voir%20mon%20portfolio-101828?style=for-the-badge&labelColor=101828&color=101828&logoColor=2DD4BF&logo=vercel" alt="Voir mon portfolio"/></a>
-<a href="https://www.linkedin.com/in/lea-nathanael-tchongwang-6a6755391"><img src="https://img.shields.io/badge/Me%20contacter%20sur%20LinkedIn-101828?style=for-the-badge&labelColor=101828&color=101828&logoColor=2DD4BF&logo=linkedin" alt="Me contacter sur LinkedIn"/></a>
+Ouvert aux missions freelance et aux collaborations autour du développement backend et de la data science : [portfolio](https://tchongwang-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/lea-nathanael-tchongwang-6a6755391).
