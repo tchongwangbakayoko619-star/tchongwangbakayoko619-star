@@ -4,8 +4,8 @@
 
 <br/><br/>
 
-<a href="https://tchongwang-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&color=111111&logoColor=white&logo=vercel" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/lea-nathanael-tchongwang-6a6755391"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&color=111111&logoColor=white&logo=linkedin" alt="LinkedIn"/></a>
+<a href="https://tchongwang-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&color=2563EB&logoColor=white&logo=vercel" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/lea-nathanael-tchongwang-6a6755391"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=flat-square&color=2563EB&logoColor=white&logo=linkedin" alt="LinkedIn"/></a>
 
 </div>
 
